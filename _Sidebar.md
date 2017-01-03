@@ -1,1 +1,0 @@
-팀원들은 Rule of command line 을 확인해 주세요!
