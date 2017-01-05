@@ -2,7 +2,7 @@
 터미널을 켜고 `git clone` 명령어로 해당 repo를 로컬에 복사합니다.
 
 `git clone https://github.com/data-telling2016/reply1988.git [custom_name]`
--> 현재 디렉토리에 _custom\_name_을 이름으로 하는 repo를 만듭니다.  
+(현재 디렉토리에 _custom\_name_을 이름으로 하는 repo를 만듭니다.)
 
 ### Pull Request
 master에 작업하는 건 코드 전체에 영향을 미칠 수 있어서 위험해요 😂 &nbsp;  
